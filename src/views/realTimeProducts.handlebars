@@ -1,0 +1,15 @@
+<h1>Productos en Tiempo Real</h1>
+<div id="list"></div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script>
+    const socket = io();
+    const list = document.getElementById('list');
+
+    socket.on('updateProducts', (products) => {
+        list.innerHTML = '';
+        products.forEach(p => {
+            list.innerHTML += `<p><strong>${p.title}</strong> - $${p.price}</p>`;
+        });
+    });
+</script>

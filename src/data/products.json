@@ -1,0 +1,57 @@
+[
+	{
+		"id": 2,
+		"title": "Papas Fritas Grandes",
+		"description": "Papas rústicas con sal de mar.",
+		"code": "PAP002",
+		"price": 3500,
+		"status": true,
+		"stock": 20,
+		"category": "Acompañamientos",
+		"thumbnails": []
+	},
+	{
+		"id": 3,
+		"title": "Gaseosa 500ml",
+		"description": "Bebida cola bien fría.",
+		"code": "BEB003",
+		"price": 1800,
+		"status": true,
+		"stock": 50,
+		"category": "Bebidas",
+		"thumbnails": []
+	},
+	{
+		"id": 4,
+		"title": "Nuggets de Pollo x10",
+		"description": "Medallones de pollo crujientes con salsa BBQ.",
+		"code": "NUG004",
+		"price": 4200,
+		"status": true,
+		"stock": 10,
+		"category": "Snacks",
+		"thumbnails": []
+	},
+	{
+		"id": 5,
+		"status": true,
+		"thumbnails": [],
+		"title": "Sundae de Chocolate",
+		"description": "Helado cremoso con salsa caliente",
+		"code": "HEL005",
+		"price": 2500,
+		"stock": 30,
+		"category": "Postres"
+	},
+	{
+		"id": 6,
+		"status": true,
+		"thumbnails": [],
+		"title": "Sundae de Chocolate",
+		"description": "Helado cremoso con salsa caliente",
+		"code": "HEL005",
+		"price": 2500,
+		"stock": 30,
+		"category": "Postres"
+	}
+]

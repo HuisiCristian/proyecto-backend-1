@@ -1,0 +1,20 @@
+<main>
+    <h1>Nuestros Productos (Vista Estática)</h1>
+    <hr>
+
+    {{#if products.length}}
+        <ul>
+            {{#each products}}
+                <li>
+                    <strong>{{this.title}}</strong><br>
+                    Descripción: {{this.description}}<br>
+                    Precio: ${{this.price}}<br>
+                    Stock: {{this.stock}}
+                </li>
+                <hr>
+            {{/each}}
+        </ul>
+    {{else}}
+        <p>No hay productos disponibles en este momento.</p>
+    {{/if}}
+</main>
